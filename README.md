@@ -3,8 +3,15 @@
 </p>
 
 <p align="center">
+  <b>Built for</b> (TikTok first, the rest to follow)<br><br>
+  <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" height="34">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" height="34">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" height="34">
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" height="34">
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/status-design_phase-F5B82E?style=flat-square" alt="Status: design phase">
-  <img src="https://img.shields.io/badge/first_platform-TikTok-1D2340?style=flat-square" alt="First platform: TikTok">
   <img src="https://img.shields.io/badge/autopilot-opt--in_only-F0437A?style=flat-square" alt="Autopilot: opt-in only">
 </p>
 
