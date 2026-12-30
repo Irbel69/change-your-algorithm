@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Change Your Algorithm: your feed, retrained on purpose." width="100%">
+  <img src="assets/banner.svg" alt="Change Your Algorithm: less brainrot, more signal." width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-design_phase-FF8A4C?style=flat-square" alt="Status: design phase">
-  <img src="https://img.shields.io/badge/first_platform-TikTok-1A1440?style=flat-square" alt="First platform: TikTok">
-  <img src="https://img.shields.io/badge/autopilot-opt--in_only-FF5A5F?style=flat-square" alt="Autopilot: opt-in only">
+  <img src="https://img.shields.io/badge/status-design_phase-F5B82E?style=flat-square" alt="Status: design phase">
+  <img src="https://img.shields.io/badge/first_platform-TikTok-1D2340?style=flat-square" alt="First platform: TikTok">
+  <img src="https://img.shields.io/badge/autopilot-opt--in_only-F0437A?style=flat-square" alt="Autopilot: opt-in only">
 </p>
 
 <p align="center">
@@ -17,9 +17,11 @@
 
 ---
 
-Social feeds are a great way to keep up with fast-moving topics. They are also very good at burying those topics under junk.
+Social feeds are a great way to keep up with fast-moving topics. They are also very good at burying those topics under brainrot.
 
-**Change Your Algorithm** is a planned Chrome extension that steers your own TikTok, Instagram, YouTube and X feeds toward the topics you pick, then measures whether it worked.
+Deleting the apps would fix the brainrot, but you would lose the good part too.
+
+**Change Your Algorithm** is a planned Chrome extension that steers your own TikTok, Instagram, YouTube and X feeds away from brainrot and toward the topics you pick, then measures whether it worked.
 
 > [!NOTE]
 > There is nothing to install yet. The research and the design are done, and the code comes next.
@@ -29,7 +31,7 @@ Social feeds are a great way to keep up with fast-moving topics. They are also v
 ```mermaid
 flowchart LR
     A[Next video] --> B[Quick look<br/>cover, first frame, caption]
-    B -->|junk or unsure| S[Skip]
+    B -->|brainrot or unsure| S[Skip]
     B -->|promising| C[Confirm<br/>more frames while it plays]
     C -->|caption lied| S
     C -->|good match| W[Watch to the end]
