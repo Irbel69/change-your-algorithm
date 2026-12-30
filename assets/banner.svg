@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Change Your Algorithm. Your feed, retrained on purpose.">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="186" y2="0">
+      <stop offset="0" stop-color="#FF5A5F"/>
+      <stop offset=".55" stop-color="#FF8A4C"/>
+      <stop offset="1" stop-color="#FFD84D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="#1A1440"/>
+  <g transform="translate(62 42)">
+    <path d="M40 92 C60 40 124 56 112 112 C102 160 38 168 42 126 C46 86 122 78 124 134 C126 184 62 204 58 164 C54 128 104 128 170 128" fill="none" stroke="url(#g)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M170 98 L218 128 L170 158 Z" fill="#FFD84D" stroke="#FFD84D" stroke-width="10" stroke-linejoin="round"/>
+  </g>
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="350" y="138" font-size="74" font-weight="800" fill="#FFFFFF" letter-spacing="-2">Change your</text>
+    <text x="350" y="214" font-size="74" font-weight="800" fill="#FFD84D" letter-spacing="-2">algorithm</text>
+    <text x="354" y="268" font-size="27" fill="#C9C3F2">Your feed, retrained on purpose.</text>
+  </g>
+  <g>
+    <g transform="translate(846 38)" opacity="0.45"><rect width="84" height="122" rx="14" fill="none" stroke="#FF5A5F" stroke-width="5"/><path d="M31 50 L53 72 M53 50 L31 72" stroke="#FF5A5F" stroke-width="6" stroke-linecap="round"/></g>
+    <g transform="translate(846 180)" opacity="0.45"><rect width="84" height="122" rx="14" fill="none" stroke="#FF5A5F" stroke-width="5"/><path d="M31 50 L53 72 M53 50 L31 72" stroke="#FF5A5F" stroke-width="6" stroke-linecap="round"/></g>
+    <g transform="translate(950 38)" opacity="0.7"><rect width="84" height="122" rx="14" fill="none" stroke="#FF5A5F" stroke-width="5"/><path d="M31 50 L53 72 M53 50 L31 72" stroke="#FF5A5F" stroke-width="6" stroke-linecap="round"/></g>
+    <g transform="translate(950 180)"><rect width="84" height="122" rx="14" fill="#FFD84D" stroke="#FFD84D" stroke-width="5"/><path d="M33 46 L57 61 L33 76 Z" fill="#1A1440" stroke="#1A1440" stroke-width="5" stroke-linejoin="round"/></g>
+    <g transform="translate(1054 38)"><rect width="84" height="122" rx="14" fill="#FFD84D" stroke="#FFD84D" stroke-width="5"/><path d="M33 46 L57 61 L33 76 Z" fill="#1A1440" stroke="#1A1440" stroke-width="5" stroke-linejoin="round"/></g>
+    <g transform="translate(1054 180)"><rect width="84" height="122" rx="14" fill="#FFD84D" stroke="#FFD84D" stroke-width="5"/><path d="M33 46 L57 61 L33 76 Z" fill="#1A1440" stroke="#1A1440" stroke-width="5" stroke-linejoin="round"/></g>
+  </g>
+</svg>
